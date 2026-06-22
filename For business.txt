@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lutong Bahay Grill</title>
+
+    <style>
+        *{
+            margin:0;
+            padding:0;
+            box-sizing:border-box;
+            font-family:Arial, sans-serif;
+        }
+
+        body{
+            background:#f8f8f8;
+        }
+
+        header{
+            background:#8B0000;
+            color:white;
+            padding:20px;
+            text-align:center;
+        }
+
+        nav{
+            background:#111;
+            padding:15px;
+            text-align:center;
+        }
+
+        nav a{
+            color:white;
+            text-decoration:none;
+            margin:0 15px;
+        }
+
+        .hero{
+            height:500px;
+            background:url('https://images.unsplash.com/photo-1504674900247-0877df9cc836?w=1600')
+            center/cover;
+            display:flex;
+            justify-content:center;
+            align-items:center;
+            text-align:center;
+            color:white;
+        }
+
+        .hero-content{
+            background:rgba(0,0,0,0.6);
+            padding:30px;
+            border-radius:10px;
+        }
+
+        .hero h1{
+            font-size:50px;
+        }
+
+        .hero p{
+            margin:15px 0;
+        }
+
+        .btn{
+            display:inline-block;
+            background:#ff9800;
+            color:white;
+            padding:12px 25px;
+            text-decoration:none;
+            border-radius:5px;
+        }
+
+        section{
+            padding:60px 10%;
+        }
+
+        h2{
+            text-align:center;
+            margin-bottom:30px;
+            color:#8B0000;
+        }
+
+        .menu{
+            display:grid;
+            grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+            gap:20px;
+        }
+
+        .card{
+            background:white;
+            padding:20px;
+            border-radius:10px;
+            box-shadow:0 0 10px rgba(0,0,0,.1);
+        }
+
+        .card h3{
+            margin-bottom:10px;
+        }
+
+        .price{
+            color:#ff5722;
+            font-weight:bold;
+        }
+
+        .gallery{
+            display:grid;
+            grid-template-columns:repeat(auto-fit,minmax(300px,1fr));
+            gap:20px;
+        }
+
+        .gallery img{
+            width:100%;
+            border-radius:10px;
+        }
+
+        .contact{
+            text-align:center;
+            line-height:2;
+        }
+
+        form{
+            max-width:500px;
+            margin:auto;
+        }
+
+        input, textarea{
+            width:100%;
+            padding:12px;
+            margin:10px 0;
+        }
+
+        button{
+            width:100%;
+            padding:12px;
+            background:#8B0000;
+            color:white;
+            border:none;
+            cursor:pointer;
+        }
+
+        footer{
+            background:#111;
+            color:white;
+            text-align:center;
+            padding:20px;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>Lutong Bahay Grill</h1>
+    <p>Authentic Filipino Cuisine</p>
+</header>
+
+<nav>
+    <a href="#about">About</a>
+    <a href="#menu">Menu</a>
+    <a href="#gallery">Gallery</a>
+    <a href="#contact">Contact</a>
+</nav>
+
+<section class="hero">
+    <div class="hero-content">
+        <h1>Delicious Filipino Food</h1>
+        <p>Freshly cooked every day.</p>
+        <a href="#menu" class="btn">View Menu</a>
+    </div>
+</section>
+
+<section id="about">
+    <h2>About Us</h2>
+    <p style="text-align:center;">
+        Lutong Bahay Grill serves traditional Filipino dishes made from
+        fresh local ingredients. Enjoy a warm dining experience with family
+        and friends.
+    </p>
+</section>
+
+<section id="menu">
+    <h2>Our Menu</h2>
+
+    <div class="menu">
+        <div class="card">
+            <h3>Chicken Inasal</h3>
+            <p>Grilled chicken with special spices.</p>
+            <p class="price">₱180</p>
+        </div>
+
+        <div class="card">
+            <h3>Pork Sisig</h3>
+            <p>Sizzling pork sisig.</p>
+            <p class="price">₱220</p>
+        </div>
+
+        <div class="card">
+            <h3>Halo-Halo</h3>
+            <p>Refreshing Filipino dessert.</p>
+            <p class="price">₱120</p>
+        </div>
+
+        <div class="card">
+            <h3>Bulalo</h3>
+            <p>Beef marrow soup.</p>
+            <p class="price">₱350</p>
+        </div>
+    </div>
+</section>
+
+<section id="gallery">
+    <h2>Food Gallery</h2>
+
+    <div class="gallery">
+        <img src="https://images.unsplash.com/photo-1555939594-58d7cb561ad1?w=600">
+        <img src="https://images.unsplash.com/photo-1544025162-d76694265947?w=600">
+        <img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=600">
+    </div>
+</section>
+
+<section id="contact">
+    <h2>Reserve a Table</h2>
+
+    <form>
+        <input type="text" placeholder="Your Name" required>
+        <input type="email" placeholder="Email Address" required>
+        <input type="date" required>
+        <textarea rows="5" placeholder="Special Request"></textarea>
+        <button type="submit">Reserve Now</button>
+    </form>
+
+    <div class="contact">
+        <p>📍 Quezon City, Philippines</p>
+        <p>📞 0912-345-6789</p>
+        <p>✉ info@lutongbahaygrill.com</p>
+    </div>
+</section>
+
+<footer>
+    <p>© 2026 Lutong Bahay Grill. All Rights Reserved.</p>
+</footer>
+
+</body>
+</html>
